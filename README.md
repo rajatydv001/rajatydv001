@@ -1,58 +1,68 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:2563EB&height=280&section=header&text=RAJAT%20YADAV&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Frontend%20Developer%20•%20React.js%20•%20Next.js%20•%20TypeScript&descAlignY=60&descSize=20"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,100:2563eb&height=280&section=header&text=RAJAT%20YADAV&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Frontend%20Engineer%20•%20React.js%20•%20Next.js%20•%20TypeScript&descAlignY=60&descSize=20"/>
 
-</div>
+<br/>
 
-<div align="center">
-
-<img src="https://readme-typing-svg.herokuapp.com?font=Inter&weight=700&size=30&duration=3500&pause=1000&color=38BDF8&center=true&vCenter=true&width=900&lines=Building+Modern+Frontend+Experiences;React.js+%7C+Next.js+%7C+TypeScript;Passionate+About+SaaS+%26+AI+Products;Creating+Premium+Responsive+Web+Apps" />
-
-</div>
-
----
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/Frontend%20Developer-2563EB?style=for-the-badge"/>
-
-<img src="https://img.shields.io/badge/React.js-0D1117?style=for-the-badge&logo=react"/>
-
-<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js"/>
-
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=26&duration=3500&pause=1000&color=38BDF8&center=true&vCenter=true&width=900&lines=Building+Modern+Frontend+Experiences;Creating+Scalable+SaaS+Applications;Focused+on+Premium+UI+%26+UX" />
 
 </div>
 
 ---
 
-# 💫 About Me
+<div align="center">
 
-<img align="right" width="340" src="https://media.giphy.com/media/L8K62iTDkzGX6/giphy.gif"/>
+<img src="https://img.shields.io/badge/Frontend%20Engineer-2563EB?style=for-the-badge&logo=react&logoColor=white"/>
 
-```typescript
-const rajat = {
-  role: "Frontend Developer",
+<img src="https://img.shields.io/badge/Open%20to%20Work-0F172A?style=for-the-badge"/>
 
-  technologies: [
-    "React.js",
-    "Next.js",
-    "TypeScript",
-    "Tailwind CSS",
-    "JavaScript"
-  ],
+<img src="https://img.shields.io/badge/SaaS%20Builder-111827?style=for-the-badge"/>
 
-  currentlyBuilding: [
+</div>
+
+---
+
+# ~/about.me
+
+<img align="right" width="430" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
+
+```ts
+const rajatYadav = {
+  role: "Frontend Engineer",
+
+  specialization: [
+    "Modern Web Applications",
+    "Responsive Frontend Systems",
     "SaaS Dashboards",
-    "AI Products",
-    "Modern Frontend Systems",
-    "Responsive UI Platforms"
+    "AI Product Interfaces"
   ],
 
-  learning: [
-    "Advanced Next.js",
-    "Scalable Architecture",
-    "Modern UI/UX"
+  techStack: {
+    frontend: [
+      "React.js",
+      "Next.js",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+
+    backend: [
+      "Node.js",
+      "REST APIs",
+      "PostgreSQL"
+    ],
+
+    tools: [
+      "Git",
+      "GitHub",
+      "Vercel",
+      "VS Code"
+    ]
+  },
+
+  currentFocus: [
+    "Scalable Frontend Architecture",
+    "Modern UI Systems",
+    "Product-Focused Development"
   ],
 
   openToWork: true
@@ -61,17 +71,44 @@ const rajat = {
 
 ---
 
-# ⚡ Tech Stack
-
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,html,css,nodejs,postgresql,firebase,git,github,vscode,vercel" />
+| ⚡ Clean Code | 🚀 Performance | 🖥️ UI/UX | 🎯 Problem Solving |
+|---|---|---|---|
+| Always | Optimized | Focused | Driven |
 
 </div>
 
 ---
 
-# 🚀 Featured Projects
+# ~/tech-stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,nodejs,postgresql,firebase,git,vercel" />
+
+</div>
+
+---
+
+# ~/currently-building
+
+```bash
+> AI-Powered SaaS Platforms
+> Modern Dashboard Systems
+> Scalable Frontend Architecture
+> Responsive UI Components
+
+while (learning) {
+   build();
+   improve();
+   repeat();
+}
+```
+
+---
+
+# ~/featured-projects
 
 <div align="center">
 
@@ -81,17 +118,16 @@ const rajat = {
 
 # 🔥 AI Spend Audit
 
-Production-grade SaaS platform for auditing and optimizing AI tool spending.
+AI-powered SaaS platform for monitoring and optimizing AI tool spending.
 
 ### Features
-- AI-powered analytics
+- Analytics dashboards
 - Stripe billing
 - Team collaboration
-- Responsive dashboard
-- SaaS architecture
+- Responsive SaaS interface
 
 ### Stack
-Next.js • TypeScript • PostgreSQL
+`Next.js` `TypeScript` `PostgreSQL`
 
 </td>
 
@@ -99,16 +135,16 @@ Next.js • TypeScript • PostgreSQL
 
 # 🛒 NectarNest
 
-Modern e-commerce frontend with responsive UI and reusable components.
+Modern e-commerce frontend with premium responsive UI and reusable components.
 
 ### Features
 - Responsive layouts
 - Product showcase
+- Clean architecture
 - Modern UI system
-- Reusable components
 
 ### Stack
-React.js • Tailwind CSS
+`React.js` `Tailwind CSS`
 
 </td>
 </tr>
@@ -118,44 +154,21 @@ React.js • Tailwind CSS
 
 ---
 
-# 🚀 Current Focus
-
-<div align="center">
-
-| Building | Exploring | Goal |
-|---|---|---|
-| SaaS Dashboards | Advanced Next.js | Scalable Frontend Apps |
-| AI Products | TypeScript Architecture | Premium UI Systems |
-| Responsive Platforms | Modern UI/UX | Product Engineering |
-
-</div>
-
----
-
-# 💻 Development Philosophy
+# ~/development-philosophy
 
 ```txt
-Build clean.
-Build scalable.
-Build responsive.
-Focus on product experience.
+Code. Build. Deploy. Repeat.
 ```
 
 ---
 
-# 🎯 2026 Goals
-
-- Build production-grade SaaS applications
-- Master Next.js ecosystem
-- Create scalable UI systems
-- Work on impactful startup products
-- Contribute to modern frontend engineering
-
----
-
-# 🌐 Connect With Me
+# ~/connect
 
 <div align="center">
+
+<a href="https://rajat-portfolio-two.vercel.app">
+<img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
 
 <a href="https://linkedin.com/in/rajatydv2930">
 <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
@@ -163,10 +176,6 @@ Focus on product experience.
 
 <a href="https://github.com/rajatydv001">
 <img src="https://img.shields.io/badge/GitHub-171515?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<a href="https://rajat-portfolio-two.vercel.app">
-<img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
 </a>
 
 </div>
@@ -183,6 +192,9 @@ Focus on product experience.
 
 <div align="center">
 
-### ⚡ Building scalable frontend experiences with modern technologies
+```bash
+> open to work
+> let's build something amazing together!
+```
 
 </div>
