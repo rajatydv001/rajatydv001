@@ -1,115 +1,188 @@
 <div align="center">
 
-# Hi 👋, I'm Rajat Yadav
-
-### Frontend Developer | React.js | Next.js | TypeScript | Tailwind CSS
-
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=24&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Frontend+Developer;React.js+%7C+Next.js+%7C+TypeScript;Building+Modern+Web+Applications;Passionate+About+SaaS+%26+AI+Products" alt="Typing SVG" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:2563EB&height=280&section=header&text=RAJAT%20YADAV&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Frontend%20Developer%20•%20React.js%20•%20Next.js%20•%20TypeScript&descAlignY=60&descSize=20"/>
 
 </div>
-
----
-
-# 🚀 About Me
-
-- 💻 Frontend Developer passionate about modern web applications
-- ⚡ Skilled in React.js, Next.js, TypeScript, and Tailwind CSS
-- 📊 Interested in SaaS dashboards, AI tools, and analytics platforms
-- 🌱 Currently learning advanced Next.js and scalable frontend architecture
-- 🎯 Open to Frontend Developer / React.js Internship Opportunities
-
----
-
-# 🛠️ Tech Stack
-
-## Frontend
-<p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,html,css" />
-</p>
-
-## Backend & Database
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,postgresql,firebase" />
-</p>
-
-## Tools & Platforms
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,vercel" />
-</p>
-
----
-
-# 📌 Featured Projects
-
-## 🔹 AI Spend Audit
-Production-grade SaaS platform to audit, optimize, and reduce AI tool spending with:
-- AI-powered insights
-- Team collaboration
-- Stripe billing
-- Analytics dashboards
-- Responsive SaaS UI
-
-### Tech Used
-Next.js • TypeScript • Tailwind CSS • PostgreSQL • Stripe
-
----
-
-## 🔹 NectarNest E-Commerce
-Modern React.js e-commerce platform with:
-- Responsive UI
-- Reusable components
-- Product showcase
-- Modern frontend design
-
-### Tech Used
-React.js • JavaScript • Tailwind CSS
-
----
-
-## 🔹 LeadFlow Pro
-CRM & lead management platform featuring:
-- Dashboard workflows
-- Automation features
-- Lead management
-- Modern UI
-
-### Tech Used
-React.js • Python • Tailwind CSS
-
----
-
-# 📊 GitHub Stats
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=rajatydv001&show_icons=true&theme=tokyonight&hide_border=true" />
-
-<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=rajatydv001&theme=tokyonight&hide_border=true" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Inter&weight=700&size=30&duration=3500&pause=1000&color=38BDF8&center=true&vCenter=true&width=900&lines=Building+Modern+Frontend+Experiences;React.js+%7C+Next.js+%7C+TypeScript;Passionate+About+SaaS+%26+AI+Products;Creating+Premium+Responsive+Web+Apps" />
 
 </div>
+
+---
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Frontend%20Developer-2563EB?style=for-the-badge"/>
+
+<img src="https://img.shields.io/badge/React.js-0D1117?style=for-the-badge&logo=react"/>
+
+<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js"/>
+
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
+
+</div>
+
+---
+
+# 💫 About Me
+
+<img align="right" width="340" src="https://media.giphy.com/media/L8K62iTDkzGX6/giphy.gif"/>
+
+```typescript
+const rajat = {
+  role: "Frontend Developer",
+
+  technologies: [
+    "React.js",
+    "Next.js",
+    "TypeScript",
+    "Tailwind CSS",
+    "JavaScript"
+  ],
+
+  currentlyBuilding: [
+    "SaaS Dashboards",
+    "AI Products",
+    "Modern Frontend Systems",
+    "Responsive UI Platforms"
+  ],
+
+  learning: [
+    "Advanced Next.js",
+    "Scalable Architecture",
+    "Modern UI/UX"
+  ],
+
+  openToWork: true
+};
+```
+
+---
+
+# ⚡ Tech Stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,html,css,nodejs,postgresql,firebase,git,github,vscode,vercel" />
+
+</div>
+
+---
+
+# 🚀 Featured Projects
+
+<div align="center">
+
+<table>
+<tr>
+<td width="50%">
+
+# 🔥 AI Spend Audit
+
+Production-grade SaaS platform for auditing and optimizing AI tool spending.
+
+### Features
+- AI-powered analytics
+- Stripe billing
+- Team collaboration
+- Responsive dashboard
+- SaaS architecture
+
+### Stack
+Next.js • TypeScript • PostgreSQL
+
+</td>
+
+<td width="50%">
+
+# 🛒 NectarNest
+
+Modern e-commerce frontend with responsive UI and reusable components.
+
+### Features
+- Responsive layouts
+- Product showcase
+- Modern UI system
+- Reusable components
+
+### Stack
+React.js • Tailwind CSS
+
+</td>
+</tr>
+</table>
+
+</div>
+
+---
+
+# 🚀 Current Focus
+
+<div align="center">
+
+| Building | Exploring | Goal |
+|---|---|---|
+| SaaS Dashboards | Advanced Next.js | Scalable Frontend Apps |
+| AI Products | TypeScript Architecture | Premium UI Systems |
+| Responsive Platforms | Modern UI/UX | Product Engineering |
+
+</div>
+
+---
+
+# 💻 Development Philosophy
+
+```txt
+Build clean.
+Build scalable.
+Build responsive.
+Focus on product experience.
+```
+
+---
+
+# 🎯 2026 Goals
+
+- Build production-grade SaaS applications
+- Master Next.js ecosystem
+- Create scalable UI systems
+- Work on impactful startup products
+- Contribute to modern frontend engineering
 
 ---
 
 # 🌐 Connect With Me
 
-<p align="left">
-<a href="https://linkedin.com/in/rajatydv2930" target="blank">
-<img src="https://skillicons.dev/icons?i=linkedin" />
+<div align="center">
+
+<a href="https://linkedin.com/in/rajatydv2930">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
-<a href="https://github.com/rajatydv001" target="blank">
-<img src="https://skillicons.dev/icons?i=github" />
+<a href="https://github.com/rajatydv001">
+<img src="https://img.shields.io/badge/GitHub-171515?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
-<a href="https://rajat-portfolio-two.vercel.app" target="blank">
-<img src="https://img.shields.io/badge/Portfolio-0A0A0A?style=for-the-badge&logo=vercel&logoColor=white" />
+<a href="https://rajat-portfolio-two.vercel.app">
+<img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
 </a>
-</p>
+
+</div>
 
 ---
 
 <div align="center">
 
-### ⭐ Building modern frontend experiences with React & Next.js
+<img src="https://komarev.com/ghpvc/?username=rajatydv001&label=Profile%20Views&color=2563EB&style=for-the-badge"/>
+
+</div>
+
+---
+
+<div align="center">
+
+### ⚡ Building scalable frontend experiences with modern technologies
 
 </div>
