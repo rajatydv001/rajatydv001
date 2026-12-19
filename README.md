@@ -1,200 +1,48 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,100:2563eb&height=280&section=header&text=RAJAT%20YADAV&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Frontend%20Engineer%20•%20React.js%20•%20Next.js%20•%20TypeScript&descAlignY=60&descSize=20"/>
+# Rajat Yadav
 
-<br/>
+**Full Stack Developer · AI Application Development · SaaS**
 
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=26&duration=3500&pause=1000&color=38BDF8&center=true&vCenter=true&width=900&lines=Building+Modern+Frontend+Experiences;Creating+Scalable+SaaS+Applications;Focused+on+Premium+UI+%26+UX" />
+Building practical, end-to-end products with modern web technologies and AI.
 
-</div>
-
----
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/Frontend%20Engineer-2563EB?style=for-the-badge&logo=react&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/Open%20to%20Work-0F172A?style=for-the-badge"/>
-
-<img src="https://img.shields.io/badge/SaaS%20Builder-111827?style=for-the-badge"/>
+[![Portfolio](https://img.shields.io/badge/Portfolio-0f172a?style=for-the-badge&logo=vercel&logoColor=white)](https://rajat-portfolio-two.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/rajatydv2930)
+![Open to work](https://img.shields.io/badge/Open%20to%20Work-16a34a?style=for-the-badge)
 
 </div>
 
----
+## About me
 
-# ~/about.me
+I build responsive web applications, backend APIs and AI-powered workflows. My focus is on reliable, maintainable software that solves real business problems — from product interfaces to database-backed applications and deployments.
 
-<img align="right" width="430" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
+- **Currently building:** DineFlow, a QR-based restaurant ordering and operations platform (in development).
+- **Interested in:** Full Stack, Software Engineering, Frontend and AI Engineering opportunities.
+- **Focus areas:** API integrations, SaaS architecture, LLM-powered applications and product UX.
 
-```ts
-const rajatYadav = {
-  role: "Frontend Engineer",
+## Technical toolkit
 
-  specialization: [
-    "Modern Web Applications",
-    "Responsive Frontend Systems",
-    "SaaS Dashboards",
-    "AI Product Interfaces"
-  ],
+| Area | Technologies |
+| :--- | :--- |
+| Frontend | React, Next.js, TypeScript, JavaScript, Tailwind CSS |
+| Backend | Python, Django, FastAPI, REST APIs, Node.js |
+| Data | PostgreSQL, Prisma ORM, Redis |
+| AI integration | OpenRouter, Gemini API, LLM-powered workflows |
+| Tools & deployment | Git, GitHub, Docker, Vercel, Neon |
 
-  techStack: {
-    frontend: [
-      "React.js",
-      "Next.js",
-      "TypeScript",
-      "Tailwind CSS"
-    ],
+## Selected projects
 
-    backend: [
-      "Node.js",
-      "REST APIs",
-      "PostgreSQL"
-    ],
+| Project | What it does | Explore |
+| :--- | :--- | :--- |
+| **AI Resume Optimizer** | AI-assisted resume optimization using Next.js, Prisma and LLM integration. | [Live demo](https://ai-resume-optimizer-hazel.vercel.app) |
+| **AI Spend Audit** | SaaS application for analyzing AI tool spending and optimization opportunities. | [Live demo](https://ai-spend-audit-rouge.vercel.app/) · [Code](https://github.com/rajatydv001/ai-spend-audit) |
+| **LeadFlow Pro** | Automated lead enrichment and PDF report generation. | [Live demo](https://leadflow-pro-orpin.vercel.app/) · [Code](https://github.com/rajatydv001/leadflow-pro) |
+| **NectarNest** | Responsive e-commerce frontend with a modern product showcase. | [Live demo](https://nectar-nest-gray.vercel.app/) · [Code](https://github.com/rajatydv001/nectar-nest-ecommerce) |
+| **DineFlow** | QR ordering, kitchen workflows and restaurant operations. Currently in development. | In progress |
+| **Developer portfolio** | Selected projects, skills and professional background. | [Portfolio](https://rajat-portfolio-two.vercel.app) |
 
-    tools: [
-      "Git",
-      "GitHub",
-      "Vercel",
-      "VS Code"
-    ]
-  },
+## Let's connect
 
-  currentFocus: [
-    "Scalable Frontend Architecture",
-    "Modern UI Systems",
-    "Product-Focused Development"
-  ],
+I'm open to software engineering opportunities where I can contribute across frontend, backend and AI integrations.
 
-  openToWork: true
-};
-```
-
----
-
-<div align="center">
-
-| ⚡ Clean Code | 🚀 Performance | 🖥️ UI/UX | 🎯 Problem Solving |
-|---|---|---|---|
-| Always | Optimized | Focused | Driven |
-
-</div>
-
----
-
-# ~/tech-stack
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,nodejs,postgresql,firebase,git,vercel" />
-
-</div>
-
----
-
-# ~/currently-building
-
-```bash
-> AI-Powered SaaS Platforms
-> Modern Dashboard Systems
-> Scalable Frontend Architecture
-> Responsive UI Components
-
-while (learning) {
-   build();
-   improve();
-   repeat();
-}
-```
-
----
-
-# ~/featured-projects
-
-<div align="center">
-
-<table>
-<tr>
-<td width="50%">
-
-# 🔥 AI Spend Audit
-
-AI-powered SaaS platform for monitoring and optimizing AI tool spending.
-
-### Features
-- Analytics dashboards
-- Stripe billing
-- Team collaboration
-- Responsive SaaS interface
-
-### Stack
-`Next.js` `TypeScript` `PostgreSQL`
-
-</td>
-
-<td width="50%">
-
-# 🛒 NectarNest
-
-Modern e-commerce frontend with premium responsive UI and reusable components.
-
-### Features
-- Responsive layouts
-- Product showcase
-- Clean architecture
-- Modern UI system
-
-### Stack
-`React.js` `Tailwind CSS`
-
-</td>
-</tr>
-</table>
-
-</div>
-
----
-
-# ~/development-philosophy
-
-```txt
-Code. Build. Deploy. Repeat.
-```
-
----
-
-# ~/connect
-
-<div align="center">
-
-<a href="https://rajat-portfolio-two.vercel.app">
-<img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>
-
-<a href="https://linkedin.com/in/rajatydv2930">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="https://github.com/rajatydv001">
-<img src="https://img.shields.io/badge/GitHub-171515?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</div>
-
----
-
-<div align="center">
-
-<img src="https://komarev.com/ghpvc/?username=rajatydv001&label=Profile%20Views&color=2563EB&style=for-the-badge"/>
-
-</div>
-
----
-
-<div align="center">
-
-```bash
-> open to work
-> let's build something amazing together!
-```
-
-</div>
+[Portfolio](https://rajat-portfolio-two.vercel.app) · [LinkedIn](https://linkedin.com/in/rajatydv2930)
