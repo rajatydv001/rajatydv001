@@ -34,8 +34,8 @@ I build responsive web applications, backend APIs and AI-powered workflows. My f
 
 | Project | What it does | Explore |
 | :--- | :--- | :--- |
-| **AI Resume Optimizer** | AI-assisted resume optimization using Next.js, Prisma and LLM integration. | [Live demo](https://ai-resume-optimizer-hazel.vercel.app) |
 | **AI Spend Audit** | SaaS application for analyzing AI tool spending and optimization opportunities. | [Live demo](https://ai-spend-audit-rouge.vercel.app/) · [Code](https://github.com/rajatydv001/ai-spend-audit) |
+| **AI Resume Optimizer** | AI-assisted resume optimization using Next.js, Prisma and LLM integration. |  |
 | **LeadFlow Pro** | Automated lead enrichment and PDF report generation. | [Live demo](https://leadflow-pro-orpin.vercel.app/) · [Code](https://github.com/rajatydv001/leadflow-pro) |
 | **NectarNest** | Responsive e-commerce frontend with a modern product showcase. | [Live demo](https://nectar-nest-gray.vercel.app/) · [Code](https://github.com/rajatydv001/nectar-nest-ecommerce) |
 | **DineFlow** | QR ordering, kitchen workflows and restaurant operations. Currently in development. | In progress |
